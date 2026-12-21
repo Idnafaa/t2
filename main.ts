@@ -1,1 +1,2 @@
-f=require('fs'),n=f.readdirSync('/input')[0];f.writeFileSync('/output/'+n.slice(0,-2)+'out',(f.readFileSync('/input/'+n)+'').match(/.+/g).sort((a,b)=>(a.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0))>b.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0)))-(a.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0))<b.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0)))).join('\n')+'\n')
+f=require('fs'),n=f.readdirSync('/input')[0]
+f.writeFileSync('/output/'+n.slice(0,-2)+'out',(f.readFileSync('/input/'+n)+'').match(/.+/g).sort((a,b)=>(a.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0))>b.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0)))-(a.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0))<b.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0)))).join('\n')+'\n')
