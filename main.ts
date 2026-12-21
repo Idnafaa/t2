@@ -1,0 +1,1 @@
+s=require('fs'),f=s.readdirSync('/input')[0];s.writeFileSync('/output/'+f.slice(0,-2)+'out',(s.readFileSync('/input/'+f)+'').match(/.+/g).sort((a,b)=>(a.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0))>b.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0)))-(a.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0))<b.split('	')[1].replace(/\d+/g,m=>m.padStart(99,0)))).join('\n')+'\n')
